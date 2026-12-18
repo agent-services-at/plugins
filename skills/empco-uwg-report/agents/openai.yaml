@@ -1,3 +1,5 @@
 interface:
   display_name: "PRÜFSTOFF EmpCo-UWG-Report"
   short_description: "Prüfe Werbetexte, Websites, Posts und Dokumente auf Risiken"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"

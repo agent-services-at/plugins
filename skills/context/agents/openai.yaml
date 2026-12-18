@@ -1,3 +1,5 @@
 interface:
   display_name: "PRÜFSTOFF Context"
   short_description: "Halte Angaben und Bewertungen deiner Organisation dauerhaft fest"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"

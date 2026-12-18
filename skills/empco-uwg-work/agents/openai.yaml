@@ -1,3 +1,5 @@
 interface:
   display_name: "PRÜFSTOFF EmpCo-UWG-Work"
   short_description: "Überarbeite Texte, prüfe Nachweise, halte deine Bewertungen fest"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"

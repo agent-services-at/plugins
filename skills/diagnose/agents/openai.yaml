@@ -1,3 +1,5 @@
 interface:
   display_name: "PRÜFSTOFF Diagnose"
   short_description: "Erstelle bei Problemen einen belegten Bericht für den Support"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
