@@ -2,8 +2,8 @@
 name: diagnose
 description: "Erstelle einen belegten Diagnosebericht für den Support: Umgebung, Verbindung, Versionen, letzter Lauf. Wenn du nach Version, Verbindung, Störung oder Problem fragst oder eine Antwort hinterfragst („prüfe die Antwort“, „was ist passiert“). Prüfaufträge und Plugin-Aktualisierung: Skill „empco-uwg-report“."
 license: Copyright (c) 2026 Niederschick OG & Tobias Zucali. All rights reserved. Use restricted to customers with a valid agreement with Niederschick OG. Storing, copying or redistributing step responses is prohibited.
-version: 2.5.0
-build: v2.5.0
+version: 2.6.0
+build: v2.6.0
 ---
 
 # Diagnose des PRÜFSTOFF EmpCo-UWG-Monitors
